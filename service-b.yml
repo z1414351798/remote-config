@@ -4,3 +4,4 @@ server:
 spring:
   application:
     name: service-b
+test: this is test hello word for service-a
